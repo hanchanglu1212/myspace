@@ -1,0 +1,7 @@
+```mermaid
+  graph TD;
+    A[Client] --> B[Server];
+    B --> C[Database];
+    A --> D[Cache];
+    D --> C;
+```
